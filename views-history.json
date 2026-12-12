@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "measurement_started_at": "2026-10-31T06:39:51Z",
-  "refreshed_through": "2026-12-11",
-  "generated_at": "2026-12-11T12:32:23Z",
+  "refreshed_through": "2026-12-12",
+  "generated_at": "2026-12-12T12:30:03Z",
   "daily": {
     "2026-10-31": {
       "/yaskcode-blog/": 10,
@@ -292,6 +292,13 @@
       "/yaskcode-blog/posts/rag-fundamentos-arquitectura/": 0
     },
     "2026-12-11": {
+      "/yaskcode-blog/": 0,
+      "/yaskcode-blog/posts/historia-campus-yaskcode/": 0,
+      "/yaskcode-blog/posts/hugging-face-modelos-datasets-ciencia-de-datos/": 0,
+      "/yaskcode-blog/posts/por-que-aprender-poo-en-la-era-de-la-ia/": 0,
+      "/yaskcode-blog/posts/rag-fundamentos-arquitectura/": 0
+    },
+    "2026-12-12": {
       "/yaskcode-blog/": 0,
       "/yaskcode-blog/posts/historia-campus-yaskcode/": 0,
       "/yaskcode-blog/posts/hugging-face-modelos-datasets-ciencia-de-datos/": 0,
